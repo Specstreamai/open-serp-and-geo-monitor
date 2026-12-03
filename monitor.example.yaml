@@ -1,0 +1,16 @@
+# open-serp-and-geo-monitor config (YAML subset, see README)
+num: 10
+brands:
+  - name: Example Co
+    domain: example.com
+competitors:
+  - name: Example Net
+    domain: example.net
+  - name: Example Org
+    domain: example.org
+queries:
+  - "best web data api for agents"
+  - "domain authority checker api"
+  - "serp rank tracker open source"
+  - "geo brand visibility report"
+  - "backlinks api pricing"

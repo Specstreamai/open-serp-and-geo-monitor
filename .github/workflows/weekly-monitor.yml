@@ -1,0 +1,50 @@
+name: weekly-monitor
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"  # every Monday at 06:00 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Last week's report, for the rank change column (skipped on the first run).
+      - uses: dawidd6/action-download-artifact@v6
+        continue-on-error: true
+        with:
+          workflow: weekly-monitor.yml
+          name: visibility-report
+          path: previous
+          if_no_artifact_found: ignore
+
+      - name: Run the monitor
+        env:
+          SPECSTREAM_API_KEY: ${{ secrets.SPECSTREAM_API_KEY }}
+        run: |
+          CONFIG=monitor.yaml
+          [ -f "$CONFIG" ] || CONFIG=monitor.example.yaml
+          MODE=""
+          if [ -z "$SPECSTREAM_API_KEY" ]; then
+            echo "No SPECSTREAM_API_KEY secret: running the offline sample."
+            MODE="--offline-sample"
+            CONFIG=monitor.example.yaml
+          fi
+          python3 monitor.py --config "$CONFIG" --previous previous/report.csv --out-dir reports $MODE
+          cat reports/report.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: visibility-report
+          path: reports/
+          retention-days: 90

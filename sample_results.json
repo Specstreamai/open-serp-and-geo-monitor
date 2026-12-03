@@ -1,0 +1,152 @@
+{
+  "label": "Offline sample for open-serp-and-geo-monitor. Search results are an illustration built on the reserved example domains, not a live run. Authority values for example.com, example.net and example.org were read from the free public SpecStream authority badge on December 3, 2026.",
+  "searches": {
+    "best web data api for agents": {
+      "sources": [
+        {
+          "url": "https://www.example.com/web-data-api",
+          "title": "Example Co Web Data API",
+          "snippet": "Example Co returns live web results as JSON with a source URL for each value."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Web_API",
+          "title": "Web API, Wikipedia",
+          "snippet": "A web API is an application programming interface for a web server or browser."
+        },
+        {
+          "url": "https://example.org/blog/agents",
+          "title": "Example Org: data for agents",
+          "snippet": "How agents call a search API, compared with Example Co and Example Net."
+        },
+        {
+          "url": "https://github.com/topics/web-search",
+          "title": "web-search topics on GitHub",
+          "snippet": "Open source projects tagged web search."
+        },
+        {
+          "url": "https://docs.example.net/api",
+          "title": "Example Net API reference",
+          "snippet": "Endpoints, keys and limits for the Example Net API."
+        },
+        {
+          "url": "https://www.reddit.com/r/webdev/",
+          "title": "r/webdev",
+          "snippet": "Which web data API do you use? Example Co came up twice."
+        }
+      ]
+    },
+    "domain authority checker api": {
+      "sources": [
+        {
+          "url": "https://example.net/authority",
+          "title": "Domain authority checker, Example Net",
+          "snippet": "Check the authority score of any domain."
+        },
+        {
+          "url": "https://docs.example.com/authority",
+          "title": "Authority endpoint, Example Co docs",
+          "snippet": "GET the authority score, global rank and referring domains of up to 100 domains."
+        },
+        {
+          "url": "https://example.org/tools/da",
+          "title": "Free DA tool, Example Org",
+          "snippet": "Paste a domain to see its authority."
+        },
+        {
+          "url": "https://stackoverflow.com/questions/tagged/seo",
+          "title": "SEO questions",
+          "snippet": "Questions tagged seo on Stack Overflow."
+        }
+      ]
+    },
+    "serp rank tracker open source": {
+      "sources": [
+        {
+          "url": "https://github.com/topics/rank-tracker",
+          "title": "rank-tracker topics on GitHub",
+          "snippet": "Open source rank trackers."
+        },
+        {
+          "url": "https://example.org/rank-tracker",
+          "title": "Example Org Rank Tracker",
+          "snippet": "Track your positions every week."
+        },
+        {
+          "url": "https://blog.example.com/rank-tracking",
+          "title": "Rank tracking with Example Co",
+          "snippet": "Run weekly rank reports from a GitHub Action with Example Co search."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Search_engine_results_page",
+          "title": "Search engine results page",
+          "snippet": "A SERP is the page a search engine shows for a query."
+        },
+        {
+          "url": "https://example.net/serp",
+          "title": "Example Net SERP API",
+          "snippet": "Search results as JSON."
+        }
+      ]
+    },
+    "geo brand visibility report": {
+      "sources": [
+        {
+          "url": "https://example.org/geo",
+          "title": "Generative engine optimization guide, Example Org",
+          "snippet": "How answer engines pick the pages they cite."
+        },
+        {
+          "url": "https://www.example.net/brand-visibility",
+          "title": "Brand visibility, Example Net",
+          "snippet": "Measure how often your brand shows in search results."
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Generative_engine_optimization",
+          "title": "Generative engine optimization",
+          "snippet": "GEO is the practice of shaping content so answer engines cite it."
+        }
+      ]
+    },
+    "backlinks api pricing": {
+      "sources": [
+        {
+          "url": "https://www.example.com/pricing",
+          "title": "Pricing, Example Co",
+          "snippet": "Backlinks calls billed per 1,000; no monthly minimum."
+        },
+        {
+          "url": "https://example.net/pricing",
+          "title": "Example Net plans",
+          "snippet": "Plans by month with backlinks included."
+        },
+        {
+          "url": "https://www.example.com/backlinks-api",
+          "title": "Backlinks API, Example Co",
+          "snippet": "Inbound referring domains and linking pages for any target."
+        },
+        {
+          "url": "https://example.org/pricing",
+          "title": "Example Org pricing",
+          "snippet": "Seats and credits."
+        }
+      ]
+    }
+  },
+  "authority": {
+    "example.com": {
+      "domain": "example.com",
+      "domain_authority": 70,
+      "global_rank": 303
+    },
+    "example.net": {
+      "domain": "example.net",
+      "domain_authority": 56,
+      "global_rank": 4804
+    },
+    "example.org": {
+      "domain": "example.org",
+      "domain_authority": 59,
+      "global_rank": 2415
+    }
+  }
+}
