@@ -1,6 +1,6 @@
 # open-serp-and-geo-monitor
 
-![SpecStream DA](https://api.specstream.ai/v1/badge/authority?domain=specstream.ai) [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE) ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-black.svg) ![Node 18+](https://img.shields.io/badge/node-18%2B-black.svg)
+[![SpecStream DA: github.com](https://api.specstream.ai/v1/badge/authority?domain=github.com)](https://specstream.ai/backlinks-api) [![License: MIT](https://img.shields.io/badge/License-MIT-black.svg)](LICENSE) ![Python 3.8+](https://img.shields.io/badge/python-3.8%2B-black.svg) ![Node 18+](https://img.shields.io/badge/node-18%2B-black.svg)
 
 An open source brand visibility, SERP rank and share of voice tracker that runs on your own machine or in GitHub Actions. Give it the queries your buyers search and the domains you compete with. It runs every query through live SpecStream web search, finds where each domain ranks, counts how often each brand is named in the results answer engines read, scores share of voice, adds Domain Authority from the SpecStream Link Graph, and writes a Markdown report and a CSV with the rank change since last week.
 
